@@ -213,5 +213,8 @@ df_robust.to_csv("Robust_Scaled.csv", index=False)
 print("\nFeature Scaling and Feature Selection Completed Successfully!")
 
  ```
+<img width="1141" height="672" alt="Screenshot 2026-12-08 151136" src="https://github.com/user-attachments/assets/a6953764-4e4c-443c-8b6f-92be8326a2c7" />
+
+
 # RESULT:
-       # INCLUDE YOUR RESULT HERE
+      To successfully verify  the given data and perform Feature Scaling and Feature Selection process .
